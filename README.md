@@ -1,3 +1,3 @@
-# ProjetFinal_Kseniya
+### I built an Object Spawner system entirely in C++ in Unreal Engine 5. The goal was to design a modular system that dynamically spawns actors, manages their lifecycle, and tracks runtime statistics.
 
-Developed with Unreal Engine 5
+The system is centered around a custom AShapeSpawner actor that uses Unreal’s timer system to periodically spawn different shapes. Each spawned object derives from a shared ABaseShape class, which encapsulates physics behavior, collision handling, and visual feedback using dynamic materials. I also implemented automatic despawning and real-time tracking of active and destroyed objects, which is displayed with a custom HUD.
